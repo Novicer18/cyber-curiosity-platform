@@ -1,4 +1,4 @@
-# Cybersecurity Knowledge
+# Cyber-Curiosity
 
 > **Explore. Learn. Analyze. Secure.**
 

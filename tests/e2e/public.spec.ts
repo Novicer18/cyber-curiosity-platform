@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test";
 test.describe("public site", () => {
   test("home page shows real published content from the database", async ({ page }) => {
     await page.goto("/");
-    await expect(page.getByRole("heading", { level: 1 })).toContainText("Cybersecurity");
+    await expect(page.getByRole("heading", { level: 1 })).toContainText("Cyber-Curiosity");
     await expect(page.getByText("Explore. Learn. Analyze. Secure.").first()).toBeVisible();
     await expect(page.getByRole("heading", { name: "Featured publications" })).toBeVisible();
     await expect(page.getByRole("heading", { name: "Latest publications" })).toBeVisible();

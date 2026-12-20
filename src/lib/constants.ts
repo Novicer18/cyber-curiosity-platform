@@ -1,4 +1,4 @@
-export const SITE_NAME = "Cybersecurity Knowledge";
+export const SITE_NAME = "Cyber-Curiosity";
 export const SITE_TAGLINE = "Explore. Learn. Analyze. Secure.";
 export const SITE_DESCRIPTION =
   "A personal cybersecurity knowledge platform: articles, CTF writeups, technical notes and tutorials.";

@@ -9,7 +9,7 @@ export function Logo({ href = "/" }: { href?: string }) {
         <ShieldCheck size={18} aria-hidden />
       </span>
       <span className="text-[0.95rem] leading-tight">
-        <span className="text-accent-strong">Cybersecurity</span> Knowledge
+        <span className="text-accent-strong">Cyber</span>-Curiosity
       </span>
       <span className="sr-only">{SITE_NAME} home</span>
     </Link>

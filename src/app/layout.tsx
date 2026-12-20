@@ -15,6 +15,8 @@ export const metadata: Metadata = {
   openGraph: { type: "website", siteName: SITE_NAME, title: SITE_NAME, description: SITE_DESCRIPTION, url: "/" },
   twitter: { card: "summary_large_image", title: SITE_NAME, description: SITE_DESCRIPTION },
   robots: { index: true, follow: true },
+  // No favicon: an empty data URL stops browsers from requesting /favicon.ico.
+  icons: { icon: "data:," },
 };
 
 export const viewport: Viewport = {

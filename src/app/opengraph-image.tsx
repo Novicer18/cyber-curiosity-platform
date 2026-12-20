@@ -23,7 +23,7 @@ export default function OpengraphImage() {
       >
         <div style={{ display: "flex", fontSize: 28, color: "#22c55e", fontFamily: "monospace" }}>$ whoami</div>
         <div style={{ display: "flex", fontSize: 76, fontWeight: 700, marginTop: 24 }}>
-          <span style={{ color: "#4ade80" }}>Cybersecurity</span>&nbsp;Knowledge
+          <span style={{ color: "#4ade80" }}>Cyber</span>-Curiosity
         </div>
         <div style={{ display: "flex", fontSize: 36, color: "#94a3b8", marginTop: 24 }}>{SITE_TAGLINE}</div>
       </div>

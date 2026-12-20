@@ -50,7 +50,7 @@ export default async function AdminOverview() {
     <>
       <AdminPageHeader
         title="Overview"
-        description="Manage everything published on Cybersecurity Knowledge."
+        description="Manage everything published on Cyber-Curiosity."
         actions={
           <LinkButton href="/admin/posts/new">
             <PenSquare size={16} aria-hidden /> New post

@@ -43,7 +43,7 @@ export default async function HomePage() {
               <Terminal size={13} aria-hidden /> {SITE_TAGLINE}
             </p>
             <h1 className="text-4xl font-bold tracking-tight text-fg sm:text-5xl lg:text-6xl">
-              Cybersecurity <span className="text-accent-strong">Knowledge</span>
+              Cyber-<span className="text-accent-strong">Curiosity</span>
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">
               {settings.hero_intro ||
