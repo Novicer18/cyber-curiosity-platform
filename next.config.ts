@@ -38,6 +38,8 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  // Hide the Next.js "N" dev-tools badge (it only ever appears in `next dev`).
+  devIndicators: false,
   // Tailwind CSS v4 loader for Turbopack.
   turbopack: {
     rules: {

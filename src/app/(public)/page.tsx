@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, BookOpen, FileText, Flag, NotebookPen, Search, Terminal } from "lucide-react";
 import { Container } from "@/components/ui/container";
@@ -32,11 +33,18 @@ export default async function HomePage() {
     <>
       {/* Hero */}
       <section className="relative overflow-hidden border-b border-border">
-        <div className="bg-grid pointer-events-none absolute inset-0" aria-hidden />
-        <div
-          className="pointer-events-none absolute -top-40 left-1/2 h-80 w-[48rem] -translate-x-1/2 rounded-full bg-accent/10 blur-3xl"
+        <Image
+          src="/images/hero-bg.webp"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="pointer-events-none object-cover object-[70%_center] opacity-70"
           aria-hidden
         />
+        {/* Darken the left side (where the text sits) and fade into the page below. */}
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-bg via-bg/85 to-bg/20" aria-hidden />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-bg via-transparent to-bg/40" aria-hidden />
         <Container className="relative py-20 sm:py-28">
           <div className="max-w-3xl animate-fade-in">
             <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent-soft px-3 py-1 font-mono text-xs text-accent-strong">
